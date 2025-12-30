@@ -1,0 +1,12 @@
+export const SAMPLE_DIAGRAMS = [
+    { label: 'Flowchart', code: 'graph TD\n  Cloud[OEM Cloud] -->|4G/5G| TCU[Telematics Unit]\n  TCU -->|Ethernet| GW[Gateway]\n  GW -->|CAN-FD| HU[Head Unit]\n  GW -->|AutoSAR Update| ECU[Engine ECU]\n  ECU -- verify signature --> Safe{Safe?}\n  Safe -- Yes --> Flash[Write Flash]\n  Safe -- No --> Rollback[Rollback]' },
+    { label: 'Sequence', code: 'sequenceDiagram\n  participant Fob as Key Fob\n  participant BCM as Body Controller\n  participant Door\n  Note over Fob, BCM: User approaches vehicle\n  BCM->>Fob: Challenge (LF Signal)\n  Fob->>BCM: Response (RF Encrypted)\n  BCM->>BCM: Validate Key\n  BCM->>Door: Unlock Request\n  Door-->>BCM: Status: Unlocked' },
+    { label: 'Class', code: 'classDiagram\n  class BMS {\n    +StateOfCharge: float\n    +Health: float\n    +Temp: float\n    +balanceCells()\n    +disconnectMainContactor()\n  }\n  class Cell {\n    +voltage: float\n    +chemistry: string\n  }\n  class ThermalSystem {\n    +coolantTemp: float\n    +pumpSpeed: int\n  }\n  BMS *-- "modules" Cell\n  BMS --> ThermalSystem : Controls' },
+    { label: 'State', code: 'stateDiagram-v2\n  [*] --> Parked\n  Parked --> Accessory : Ignition On\n  Accessory --> Cranking : Start Button\n  Cranking --> Running : Engine Start\n  Running --> Idling : Speed = 0\n  Running --> Driving : Speed > 0\n  Driving --> Running\n  Running --> Parked : Ignition Off' },
+    { label: 'ER', code: 'erDiagram\n  VEHICLE ||--|{ ECU : contains\n  ECU ||--o{ DTC : generates\n  VEHICLE ||--|{ SERVICE-RECORD : has' },
+    { label: 'Gantt', code: 'gantt\n  title Vehicle Dev Cycle\n  dateFormat YYYY-MM-DD\n  section Design\n  Concept :2025-01-01, 30d\n  Prototyping :45d\n  section Testing\n  Winter Test :2025-05-01, 20d\n  Homologation :2025-06-01, 30d' },
+    { label: 'Mindmap', code: 'mindmap\n  root((ADAS))\n    Perception\n      Radar\n      Lidar\n      Camera\n    Control\n      ACC\n      LKA\n      AEB\n    Planning\n      Path Finding\n      Obstacle Avoidance' },
+    { label: 'Pie', code: 'pie title DTC Distribution\n  "Powertrain" : 40\n  "Chassis" : 15\n  "Infotainment" : 35\n  "Body" : 10' },
+    { label: 'Git', code: 'gitGraph\n  commit\n  branch feature/ota\n  checkout feature/ota\n  commit\n  commit\n  checkout main\n  merge feature/ota\n  commit tag: "v1.2.0"' },
+    { label: 'User Journey', code: 'journey\n  title Driver Morning\n  section Unlock\n    KeyFob: 5: Driver\n    Door: 5: Car\n  section Drive\n    Start Engine: 5: Driver\n    Connect BT: 3: Phone\n    Navigate: 4: HeadUnit' },
+];

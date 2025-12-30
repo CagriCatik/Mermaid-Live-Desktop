@@ -22,6 +22,10 @@ Mermaid Live Desktop is a native desktop application designed to generate, edit,
 
 By leveraging Ollama locally, it ensures that sensitive system architectures and logic descriptions remain strictly on the host machine.
 
+<div align="center">
+  <img src="image/screenshot.png" alt="screenshot" width="600">
+</div>
+
 ## Key Features
 
 *   **Native Desktop Experience**: Runs as a standalone windowed application on Windows, Mac, or Linux.

@@ -1,0 +1,11 @@
+Input Description:
+{{ semantic_text }}
+
+Generation algorithm (apply silently):
+1. Analyze the description to determine the specific Diagram Type, Entities, and Connections.
+2. Sanitize all IDs to ID-safe form (A-Za-z0-9_ only).
+3. For every label, if any risky character exists, wrap it in double quotes.
+4. Emit one line per node/edge/subgraph directive.
+5. Validate: all referenced IDs exist; all subgraphs closed; no lowercase "end" as unquoted flowchart node text; no Unicode.
+
+Output the Mermaid code block now.
