@@ -8,6 +8,7 @@ class GenerateRequest(BaseModel):
 
 class GenerateResponse(BaseModel):
     mermaid: str
+    reasoning: Optional[str] = None
 
 class RepairRequest(BaseModel):
     mermaid: str

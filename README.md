@@ -9,6 +9,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?style=flat-square&logo=fastapi)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python)
 ![Ollama](https://img.shields.io/badge/AI-Ollama_Local-black?style=flat-square&logo=openai)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/CagriCatik/Mermaid-Live-Desktop)
 
 **A secure, locally-hosted AI diagramming Desktop Application.**
 
@@ -20,11 +21,27 @@
 
 Mermaid Live Desktop is a native desktop application designed to generate, edit, and repair Mermaid diagrams using local Large Language Models (LLMs). It combines a React/Electron frontend with a Python FastAPI backend to deliver a secure, offline-capable diagramming experience.
 
-By leveraging Ollama locally, it ensures that sensitive system architectures and logic descriptions remain strictly on the host machine.
+By leveraging **Ollama** locally, it ensures that sensitive system architectures and logic descriptions remain strictly on the host machine.
+
+### Demonstration
+
+**Semantic Generation**
+
+Generate complex diagrams from natural language prompts using local AI models.
 
 <div align="center">
-  <img src="image/screenshot.png" alt="screenshot" width="600">
+  <img src="image/screenshot_1.png" alt="Semantic Generation" width="900">
 </div>
+
+**Mermaid Code Editor**
+
+Refine your diagrams with a real-time preview and AI-powered syntax correction.
+
+<div align="center">
+  <img src="image/screenshot_2.png" alt="Mermaid Code Editor" width="900">
+</div>
+
+
 
 ## Key Features
 
